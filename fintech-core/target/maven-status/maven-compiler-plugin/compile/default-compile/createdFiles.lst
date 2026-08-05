@@ -1,0 +1,6 @@
+com/portfolio/fintech/core/models/Transaction.class
+com/portfolio/fintech/core/rules/VelocityRule.class
+com/portfolio/fintech/core/rules/AmountThresholdRule.class
+com/portfolio/fintech/core/rules/FraudRule.class
+com/portfolio/fintech/core/rules/TimeWindowRule.class
+com/portfolio/fintech/core/rules/SalamiAttackRule.class

@@ -1,0 +1,38 @@
+version: '3.8'
+
+services:
+  # -------------------------------------
+  # 1. CONTENEDOR DE BASE DE DATOS
+  # -------------------------------------
+  db:
+    image: postgres:15-alpine
+    container_name: fintech-postgres-db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: admin123
+      POSTGRES_DB: fintech_db
+    ports:
+      - "5434:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data # Esto evita que los datos se borren si el contenedor se apaga
+
+  # -------------------------------------
+  # 2. CONTENEDOR DE LA API SPRING BOOT
+  # -------------------------------------
+  api:
+    build:
+      context: ./fintech-api
+      dockerfile: Dockerfile
+    container_name: fintech-batch-api
+    ports:
+      - "8081:8081"
+    environment:
+      # Inyectamos la URL correcta apuntando al contenedor 'db'
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/fintech_db
+      SPRING_DATASOURCE_USERNAME: postgres
+      SPRING_DATASOURCE_PASSWORD: admin123
+    depends_on:
+      - db # Obliga a que la API espere a que la Base de Datos arranque primero
+
+volumes:
+  postgres_data:

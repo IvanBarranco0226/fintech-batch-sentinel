@@ -1,0 +1,6 @@
+/home/ivanespinoza/java_projects/fintech-batch-sentinel/fintech-core/src/main/java/com/portfolio/fintech/core/rules/SalamiAttackRule.java
+/home/ivanespinoza/java_projects/fintech-batch-sentinel/fintech-core/src/main/java/com/portfolio/fintech/core/rules/VelocityRule.java
+/home/ivanespinoza/java_projects/fintech-batch-sentinel/fintech-core/src/main/java/com/portfolio/fintech/core/rules/FraudRule.java
+/home/ivanespinoza/java_projects/fintech-batch-sentinel/fintech-core/src/main/java/com/portfolio/fintech/core/models/Transaction.java
+/home/ivanespinoza/java_projects/fintech-batch-sentinel/fintech-core/src/main/java/com/portfolio/fintech/core/rules/TimeWindowRule.java
+/home/ivanespinoza/java_projects/fintech-batch-sentinel/fintech-core/src/main/java/com/portfolio/fintech/core/rules/AmountThresholdRule.java

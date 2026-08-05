@@ -1,0 +1,14 @@
+# ID,CUENTA,MONTO,FECHA_HORA
+# 1. Transacción perfectamente normal (Debería ser APROBADA)
+TX-1001,CUENTA-A,500.00,2026-08-04T10:00:00
+# 2. Ataque Salami (3 micro-transacciones a la misma cuenta. La 3ra debe ser RECHAZADA)
+TX-2001,CUENTA-OBJETIVO,1.50,2026-08-04T10:15:00
+TX-2002,CUENTA-OBJETIVO,1.50,2026-08-04T10:16:00
+TX-2003,CUENTA-OBJETIVO,1.50,2026-08-04T10:17:00
+# 3. Violación de Velocidad (2 transacciones en menos de 30 segundos. La 2da debe ser RECHAZADA)
+TX-3001,CUENTA-B,200.00,2026-08-04T11:00:00
+TX-3002,CUENTA-B,500.00,2026-08-04T11:00:15
+# 4. Violación de Horario (Fuera de la ventana de 08:00 a 18:00. Debe ser RECHAZADA)
+TX-4001,CUENTA-C,1500.00,2026-08-04T23:30:00
+# 5. Límite de Monto Excedido (Mayor a 10,000. Debe ser RECHAZADA)
+TX-5001,CUENTA-D,15000.00,2026-08-04T12:00:00

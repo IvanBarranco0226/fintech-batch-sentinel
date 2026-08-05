@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- Información del Proyecto Raíz -->
+    <groupId>com.portfolio.fintech</groupId>
+    <artifactId>fintech-batch-sentinel</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+
+    <!-- El empaquetado 'pom' indica que este es un proyecto contenedor, no un JAR -->
+    <packaging>pom</packaging>
+
+    <name>FinTech-Batch-Sentinel</name>
+
+    <!-- Propiedades Globales (Aquí forzamos Java 8) -->
+    <properties>
+        <maven.compiler.source>1.8</maven.compiler.source>
+        <maven.compiler.target>1.8</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <!-- Declaración de los 3 submódulos -->
+    <modules>
+        <module>fintech-core</module>
+        <module>fintech-batch</module>
+        <module>fintech-api</module>
+    </modules>
+
+</project>

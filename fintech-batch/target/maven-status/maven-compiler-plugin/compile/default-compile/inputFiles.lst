@@ -1,0 +1,3 @@
+/home/ivanespinoza/java_projects/fintech-batch-sentinel/fintech-batch/src/main/java/com/portfolio/fintech/batch/executor/ParallelBatchExecutor.java
+/home/ivanespinoza/java_projects/fintech-batch-sentinel/fintech-batch/src/main/java/com/portfolio/fintech/batch/proccessor/BatchProcessor.java
+/home/ivanespinoza/java_projects/fintech-batch-sentinel/fintech-batch/src/main/java/com/portfolio/fintech/batch/reader/ChunkedBatchReader.java

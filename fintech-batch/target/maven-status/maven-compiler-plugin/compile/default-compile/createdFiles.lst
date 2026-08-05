@@ -1,0 +1,3 @@
+com/portfolio/fintech/batch/executor/ParallelBatchExecutor.class
+com/portfolio/fintech/batch/proccessor/BatchProcessor.class
+com/portfolio/fintech/batch/reader/ChunkedBatchReader.class

@@ -1,0 +1,4 @@
+com/portfolio/fintech/api/repositories/TransactionRepository.class
+com/portfolio/fintech/api/FinTechApplication.class
+com/portfolio/fintech/api/services/IntegrationService.class
+com/portfolio/fintech/api/controllers/BatchController.class
